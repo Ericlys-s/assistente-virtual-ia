@@ -1,0 +1,7 @@
+# Chave da API: NUNCA enviar ao GitHub
+.env
+
+# Ambiente virtual e arquivos temporarios do Python
+.venv/
+__pycache__/
+*.pyc

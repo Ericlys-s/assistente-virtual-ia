@@ -1,0 +1,70 @@
+{
+  "tema": "Preparo e organização da bancada de laboratório de microbiologia",
+  "aviso": "Projeto educacional. Conteúdo baseado em boas práticas gerais de laboratório. Não substitui o procedimento oficial nem o supervisor.",
+  "itens": [
+    {
+      "id": 1,
+      "tipo": "procedimento",
+      "pergunta": "O que devo fazer antes de começar a trabalhar na bancada?",
+      "resposta": "Antes de começar: 1) Lave as mãos. 2) Vista o jaleco bem fechado. 3) Use calçado fechado. 4) Prenda o cabelo. 5) Retire anéis e pulseiras.",
+      "palavras_chave": ["antes de começar", "jaleco", "mãos", "cabelo", "anéis", "pulseiras", "calçado", "preparação pessoal"],
+      "fonte": "Boas práticas gerais de laboratório"
+    },
+    {
+      "id": 2,
+      "tipo": "procedimento",
+      "pergunta": "Como desinfetar a bancada antes de usar?",
+      "resposta": "1) Aplique álcool 70% (ou o desinfetante indicado pelo seu laboratório) na superfície. 2) Respeite o tempo de contato do produto. 3) Limpe com papel limpo.",
+      "palavras_chave": ["desinfetar", "desinfecção", "álcool 70", "limpar bancada", "higienizar", "tempo de contato"],
+      "fonte": "Boas práticas gerais de laboratório"
+    },
+    {
+      "id": 3,
+      "tipo": "procedimento",
+      "pergunta": "Como organizar a bancada?",
+      "resposta": "1) Deixe sobre a bancada só o que você vai usar. 2) Separe a área limpa da área de descarte. 3) Mantenha ao alcance o material que você mais usa.",
+      "palavras_chave": ["organizar", "organização", "área limpa", "área de descarte", "bancada", "material"],
+      "fonte": "Boas práticas gerais de laboratório"
+    },
+    {
+      "id": 4,
+      "tipo": "procedimento",
+      "pergunta": "Preciso identificar placas e tubos antes de usar?",
+      "resposta": "Sim! Rotule placas e tubos antes de manipular. Anote a amostra, a data e o responsável. Assim você evita trocas e confusões depois.",
+      "palavras_chave": ["rotular", "rótulo", "identificar", "identificação", "placas", "tubos", "etiqueta"],
+      "fonte": "Boas práticas gerais de laboratório"
+    },
+    {
+      "id": 5,
+      "tipo": "conceito",
+      "pergunta": "Por que preciso desinfetar a bancada antes e depois do trabalho?",
+      "resposta": "Antes, para proteger a amostra de contaminação externa. Depois, para proteger as pessoas do material que foi manipulado.",
+      "palavras_chave": ["por que desinfetar", "antes e depois", "contaminação", "proteger", "importância"],
+      "fonte": "Boas práticas gerais de laboratório"
+    },
+    {
+      "id": 6,
+      "tipo": "procedimento",
+      "pergunta": "O que fazer ao terminar o trabalho na bancada?",
+      "resposta": "Ao terminar: 1) Descarte o material nos recipientes corretos. 2) Desinfete a bancada. 3) Retire as luvas. 4) Lave as mãos.",
+      "palavras_chave": ["terminar", "finalizar", "encerrar", "descarte", "luvas", "lavar as mãos", "fim do trabalho"],
+      "fonte": "Boas práticas gerais de laboratório"
+    },
+    {
+      "id": 7,
+      "tipo": "problema",
+      "pergunta": "Derramei algo na bancada. O que eu faço?",
+      "resposta": "ATENÇÃO: avise o responsável e não limpe com a mão desprotegida. Depois, cubra com papel absorvente, aplique o desinfetante e siga o procedimento oficial de descarte do seu laboratório.",
+      "palavras_chave": ["derramei", "derramamento", "derramar", "respingo", "acidente", "líquido", "bancada suja"],
+      "fonte": "Boas práticas gerais de laboratório"
+    },
+    {
+      "id": 8,
+      "tipo": "problema",
+      "pergunta": "Suspeito que algum material está contaminado. O que eu faço?",
+      "resposta": "ATENÇÃO: não abra o material. Isole-o e avise o supervisor antes de descartar qualquer coisa. Quem decide o destino do material é o responsável.",
+      "palavras_chave": ["contaminação", "contaminado", "suspeita", "crescimento estranho", "placa estranha", "isolar"],
+      "fonte": "Boas práticas gerais de laboratório"
+    }
+  ]
+}
